@@ -1,0 +1,187 @@
+[
+  {
+    "id": "r-sichuan-001",
+    "type": "restaurant",
+    "name": { "zh": "蜀香小馆", "en": "Shu Aroma Bistro" },
+    "cuisine": { "zh": "川菜", "en": "Sichuan" },
+    "cuisineCode": "sichuan",
+    "price": "mid",
+    "geo": { "lat": 31.2304, "lng": 121.4737 },
+    "meals": ["lunch", "dinner"],
+    "link": "https://maps.example.com/shu-aroma"
+  },
+  {
+    "id": "r-cantonese-001",
+    "type": "restaurant",
+    "name": { "zh": "粤味居", "en": "Canton House" },
+    "cuisine": { "zh": "粤菜", "en": "Cantonese" },
+    "cuisineCode": "cantonese",
+    "price": "high",
+    "geo": { "lat": 31.228, "lng": 121.48 },
+    "meals": ["lunch", "dinner"],
+    "link": "https://maps.example.com/canton-house"
+  },
+  {
+    "id": "r-japanese-001",
+    "type": "restaurant",
+    "name": { "zh": "小林寿司", "en": "Kobayashi Sushi" },
+    "cuisine": { "zh": "日料", "en": "Japanese" },
+    "cuisineCode": "japanese",
+    "price": "high",
+    "geo": { "lat": 31.229, "lng": 121.47 },
+    "meals": ["lunch", "dinner"],
+    "link": "https://maps.example.com/kobayashi"
+  },
+  {
+    "id": "r-thai-001",
+    "type": "restaurant",
+    "name": { "zh": "泰来泰去", "en": "Thai Go" },
+    "cuisine": { "zh": "泰餐", "en": "Thai" },
+    "cuisineCode": "thai",
+    "price": "mid",
+    "geo": { "lat": 31.232, "lng": 121.472 },
+    "meals": ["lunch", "dinner"],
+    "link": "https://maps.example.com/thaigo"
+  },
+  {
+    "id": "r-hunan-001",
+    "type": "restaurant",
+    "name": { "zh": "湘味人家", "en": "Hunan Home" },
+    "cuisine": { "zh": "湘菜", "en": "Hunan" },
+    "cuisineCode": "hunan",
+    "price": "mid",
+    "geo": { "lat": 31.235, "lng": 121.471 },
+    "meals": ["lunch", "dinner", "late"],
+    "link": "https://maps.example.com/hunan-home"
+  },
+  {
+    "id": "r-burger-001",
+    "type": "restaurant",
+    "name": { "zh": "汉堡小站", "en": "Burger Stop" },
+    "cuisine": { "zh": "西式快餐", "en": "Burger" },
+    "cuisineCode": "burger",
+    "price": "low",
+    "geo": { "lat": 31.23, "lng": 121.475 },
+    "meals": ["lunch", "dinner", "late"],
+    "link": "https://maps.example.com/burger-stop"
+  },
+  {
+    "id": "r-noodle-001",
+    "type": "restaurant",
+    "name": { "zh": "阿福面馆", "en": "A-Fu Noodles" },
+    "cuisine": { "zh": "面馆", "en": "Noodle" },
+    "cuisineCode": "noodle",
+    "price": "low",
+    "geo": { "lat": 31.236, "lng": 121.469 },
+    "meals": ["breakfast", "lunch", "dinner"],
+    "link": "https://maps.example.com/afu-noodles"
+  },
+  {
+    "id": "r-hotpot-001",
+    "type": "restaurant",
+    "name": { "zh": "辣翻天火锅", "en": "Spicy Pot" },
+    "cuisine": { "zh": "火锅", "en": "Hotpot" },
+    "cuisineCode": "hotpot",
+    "price": "mid",
+    "geo": { "lat": 31.231, "lng": 121.468 },
+    "meals": ["dinner", "late"],
+    "link": "https://maps.example.com/spicy-pot"
+  },
+  {
+    "id": "r-coffee-001",
+    "type": "restaurant",
+    "name": { "zh": "清晨咖啡", "en": "Morning Coffee" },
+    "cuisine": { "zh": "咖啡", "en": "Coffee" },
+    "cuisineCode": "coffee",
+    "price": "mid",
+    "geo": { "lat": 31.234, "lng": 121.466 },
+    "meals": ["breakfast", "lunch"],
+    "link": "https://maps.example.com/morning-coffee"
+  },
+  {
+    "id": "r-dessert-001",
+    "type": "restaurant",
+    "name": { "zh": "甜蜜时光", "en": "Sweet Time" },
+    "cuisine": { "zh": "甜品", "en": "Dessert" },
+    "cuisineCode": "dessert",
+    "price": "low",
+    "geo": { "lat": 31.233, "lng": 121.465 },
+    "meals": ["lunch", "dinner", "late"],
+    "link": "https://maps.example.com/sweet-time"
+  },
+  {
+    "id": "d-noodle-001",
+    "type": "dish",
+    "name": { "zh": "红烧牛肉面", "en": "Braised Beef Noodles" },
+    "cuisine": { "zh": "面食", "en": "Noodle" },
+    "cuisineCode": "noodle",
+    "price": "low",
+    "meals": ["lunch", "dinner"]
+  },
+  {
+    "id": "d-sushi-001",
+    "type": "dish",
+    "name": { "zh": "三文鱼寿司", "en": "Salmon Sushi" },
+    "cuisine": { "zh": "日料", "en": "Japanese" },
+    "cuisineCode": "japanese",
+    "price": "high",
+    "meals": ["lunch", "dinner"]
+  },
+  {
+    "id": "d-curry-001",
+    "type": "dish",
+    "name": { "zh": "冬阴功汤面", "en": "Tom Yum Noodles" },
+    "cuisine": { "zh": "泰餐", "en": "Thai" },
+    "cuisineCode": "thai",
+    "price": "mid",
+    "meals": ["lunch", "dinner"]
+  },
+  {
+    "id": "d-mapotofu-001",
+    "type": "dish",
+    "name": { "zh": "麻婆豆腐盖饭", "en": "Mapo Tofu Rice" },
+    "cuisine": { "zh": "川菜", "en": "Sichuan" },
+    "cuisineCode": "sichuan",
+    "price": "low",
+    "meals": ["lunch", "dinner"]
+  },
+  {
+    "id": "d-salad-001",
+    "type": "dish",
+    "name": { "zh": "鸡肉凯撒沙拉", "en": "Chicken Caesar Salad" },
+    "cuisine": { "zh": "西餐", "en": "Western" },
+    "cuisineCode": "western",
+    "price": "mid",
+    "meals": ["lunch", "dinner"]
+  },
+  {
+    "id": "r-vegan-001",
+    "type": "restaurant",
+    "name": { "zh": "绿意蔬房", "en": "Green Leaf Vegan" },
+    "cuisine": { "zh": "素食", "en": "Vegan" },
+    "cuisineCode": "vegan",
+    "price": "mid",
+    "geo": { "lat": 31.238, "lng": 121.47 },
+    "meals": ["lunch", "dinner"]
+  },
+  {
+    "id": "r-breakfast-001",
+    "type": "restaurant",
+    "name": { "zh": "早安豆浆", "en": "Morning Soy" },
+    "cuisine": { "zh": "中式早餐", "en": "Chinese Breakfast" },
+    "cuisineCode": "breakfast-cn",
+    "price": "low",
+    "geo": { "lat": 31.239, "lng": 121.471 },
+    "meals": ["breakfast"]
+  },
+  {
+    "id": "r-late-001",
+    "type": "restaurant",
+    "name": { "zh": "深夜食堂", "en": "Late Night Bites" },
+    "cuisine": { "zh": "夜宵", "en": "Late Night" },
+    "cuisineCode": "late-night",
+    "price": "low",
+    "geo": { "lat": 31.227, "lng": 121.469 },
+    "meals": ["late"]
+  }
+]
